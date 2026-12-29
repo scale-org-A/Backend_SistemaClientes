@@ -1,0 +1,8 @@
+{
+  "build": {
+    "buildCommand": "mvn -DskipTests clean package -q"
+  },
+  "deploy": {
+    "startCommand": "java -jar target/*.jar"
+  }
+}
